@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f1df;
+    color: #1f1f1f;
+}
+
+/* ENCABEZADO GENERAL */
+
+.encabezado {
+    background: #ffcc00;
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 5px solid #e63946;
+}
+
+.encabezado h1 {
+    font-size: 56px;
+    color: #e63946;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.encabezado p {
+    font-size: 18px;
+    max-width: 760px;
+    margin: auto;
+    line-height: 1.4;
+}
+
+/* MENÚ */
+
+.menu {
+    background: #1d3557;
+    padding: 16px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+/* CONTENEDOR GENERAL */
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* PÁGINA DE INICIO */
+
+.portada {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.texto-portada h2 {
+    font-size: 38px;
+    color: #e63946;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.texto-portada p {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background: #e63946;
+    color: white;
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: #1d3557;
+}
+
+.imagen-portada img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* BLOQUES DE INICIO */
+
+.bloques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.bloques article {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px solid #ffcc00;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
+}
+
+.bloques h3 {
+    color: #e63946;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.bloques p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* INTRO DE CADA SECCIÓN */
+
+.intro-seccion {
+    background: white;
+    padding: 32px;
+    border-radius: 25px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.intro-seccion h2 {
+    font-size: 34px;
+    color: #e63946;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.intro-seccion p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* TARJETAS DE MEKATOS */
+
+.galeria-mekatos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.tarjeta-mekato {
+    background: white;
+    border-radius: 25px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 22px;
+    align-items: center;
+    border: 3px solid #ffcc00;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.tarjeta-mekato img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.tarjeta-mekato h3 {
+    color: #e63946;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.tarjeta-mekato p {
+    font-size: 16.5px;
+    line-height: 1.5;
+}
+
+/* PÁGINA DEL TENDERO */
+
+.seccion-tendero {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.seccion-tendero img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 28px;
+}
+
+.seccion-tendero h2 {
+    font-size: 38px;
+    color: #e63946;
+    margin-bottom: 18px;
+}
+
+.seccion-tendero p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+/* PIE DE PÁGINA */
+
+.pie {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    font-size: 15px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+    .portada {
+        grid-template-columns: 1fr;
+    }
+
+    .bloques {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-mekatos {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-mekato {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .tarjeta-mekato img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .encabezado h1 {
+        font-size: 38px;
+        letter-spacing: 3px;
+    }
+
+    .menu a {
+        display: block;
+        margin: 10px 0;
+    }
+}
